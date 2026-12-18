@@ -11,6 +11,8 @@ But time is running out. With each passing moment, more of her essence disperses
 
 Your choice determines her fate—and yours.
 
+Play the game on itch.io: [WolfLight](https://bluekillspop.itch.io/wolflight)
+
 ---
 
 ## Features
